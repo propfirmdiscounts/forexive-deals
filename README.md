@@ -53,7 +53,7 @@ Total deals tracked: **29**
 |---|---|---|---|---|---|
 | 2026-11-26 | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
 | 2026-11-24 | Forexive: $29 Challenge, Four Free Add-Ons | $29 | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/) |
-| 2026-11-21 | Forexive: New User Offer: 20% Off | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/) |
+| 2026-11-21 | Forexive: New User Offer: 20% Off | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/) |
 | 2026-11-06 | Forexive: 1-Step Access $5 Start Any Size | $5 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/) |
 | 2026-10-14 | Forexive: 30% Off All Evaluation Accounts | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-30-off-all-challenges-new-chapter/) |
 | 2026-09-30 | Forexive: 30% Off All Evaluation Challenges | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-30-off-all-challenges/) |
