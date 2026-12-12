@@ -20,7 +20,7 @@ As of December 2026, the verified Forexive discount code is WHCTXQHRIG — 30% O
 ## Latest Forexive deal: Black Friday: 25% Off 1-Step & 2-Step
 
 - Published: 2026-11-26
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 25% off
 - Event: Black Friday
 - Scope: 1-Step Challenges, 2-Step Challenges, Evaluations
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Forexive deal?**
 
-**Black Friday: 25% Off 1-Step & 2-Step** — published 2026-11-26. Offer ends: Limited time. The offer is 25% off.
+**Black Friday: 25% Off 1-Step & 2-Step** — published 2026-11-26. Offer ends: Ended. The offer is 25% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **29**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-26 | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
+| 2026-11-26 | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
 | 2026-11-24 | Forexive: $29 Challenge, Four Free Add-Ons | $29 | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/) |
 | 2026-11-21 | Forexive: New User Offer: 20% Off | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/) |
 | 2026-11-06 | Forexive: 1-Step Access $5 Start Any Size | $5 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/) |
