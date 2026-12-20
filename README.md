@@ -20,7 +20,7 @@ As of December 2026, the verified Forexive discount code is WHCTXQHRIG — 30% O
 ## Latest Forexive deal: Christmas Offer Open
 
 - Published: 2026-12-12
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 20% off
 - Event: Christmas
 - Scope: Standard Challenges, Instant Funding And Access Program
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Forexive deal?**
 
-**Christmas Offer Open** — published 2026-12-12. Offer ends: Limited time. The offer is 20% off.
+**Christmas Offer Open** — published 2026-12-12. Offer ends: Ended. The offer is 20% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **30**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-12 | Forexive: Christmas Offer Open | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) |
+| 2026-12-12 | Forexive: Christmas Offer Open | 20% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) |
 | 2026-11-26 | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
 | 2026-11-24 | Forexive: $29 Challenge, Four Free Add-Ons | $29 | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/) |
 | 2026-11-21 | Forexive: New User Offer: 20% Off | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/) |
