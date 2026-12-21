@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Forexive discount code is WHCTXQHRIG — 30% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Offer Open".
 
-> This Forexive page sets out the firm behind the accounts first, with company information, contact details and trader reviews, then regular fees for Access 1-Step, 1-Step, 2-Step and Instant routes by account size. Forex/CFD traders can weigh a staged evaluation against instant funding, noting where the Access cost falls due after passing, and check drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Forexive deals page.
+> FOREXIVE has developed a unique one-step and two-step evaluation program to identify talented traders. These assessments can also be tailored to accommodate various trading strategies. Upon successfully completing the evaluation, you can remotely manage a FOREXIVE account with an initial balance of up to 250,000 USD once approved.
 >
 > — Forexive, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/forexive.com)
 
@@ -10,7 +10,7 @@ As of December 2026, the verified Forexive discount code is WHCTXQHRIG — 30% O
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-12
-- Trustpilot: [3.9/5 (124 reviews)](https://www.trustpilot.com/review/forexive.com)
+- Trustpilot: [3.9/5 (125 reviews)](https://www.trustpilot.com/review/forexive.com)
 - GitHub repository: [Forexive Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/forexive-deals)
 - Activate: [Activate Forexive Discount Code](https://propfirmdiscount.com/go/forexive)
 - Firm page: [Forexive Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/forexive/)
